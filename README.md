@@ -1,8 +1,8 @@
-# Bitaro LLC - Professional IT Services Platform
+# INFRAYLIKS IT CONSULTING - Professional IT Services Platform
 
 ## 📋 Project Description
 
-**Bitaro LLC** is a modern, professional web platform for IT services with **direct purchase flow**. Built with pure HTML, CSS, and JavaScript (no frameworks), this responsive website provides a complete solution to present services with **automatic email notifications** and **payment gateway integration**.
+**INFRAYLIKS IT CONSULTING** is a modern, professional web platform for IT services with **direct purchase flow**. Built with pure HTML, CSS, and JavaScript (no frameworks), this responsive website provides a complete solution to present services with **automatic email notifications** and **payment gateway integration**.
 
 ### Key Features:
 
@@ -232,7 +232,7 @@ const PAYMENT_GATEWAY_URL = 'https://checkout.stripe.com/pay/YOUR_SESSION_ID';
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐
-│                    Bitaro LLC Web Platform                      │
+│                    INFRAYLIKS IT CONSULTING Web Platform        │
 ├─────────────────────────────────────────────────────────────────┤
 │                                                                 │
 │  ┌───────────────────────────────────────────────────────────┐ │
@@ -502,7 +502,7 @@ For issues or questions:
 
 ## 📄 License
 
-This project is created for Bitaro LLC and is proprietary software.
+This project is created for INFRAYLIKS IT CONSULTING and is proprietary software.
 
 ---
 
@@ -530,6 +530,6 @@ This project is created for Bitaro LLC and is proprietary software.
 
 ---
 
-**Thank you for using Bitaro LLC Professional IT Services Platform!**
+**Thank you for using INFRAYLIKS IT CONSULTING Professional IT Services Platform!**
 
 For more information, visit: https://bitaro.com (when available)

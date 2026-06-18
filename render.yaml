@@ -22,4 +22,4 @@ services:
       - key: SUPPORT_PHONE
         sync: false
       - key: COMPANY_NAME
-        value: Bitaro LLC
+        value: INFRAYLIKS IT CONSULTING

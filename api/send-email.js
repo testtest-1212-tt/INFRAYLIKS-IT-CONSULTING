@@ -118,7 +118,7 @@ module.exports = async (req, res) => {
     const emailReplyTo = process.env.EMAIL_REPLY_TO || emailFrom;
     const supportEmail = process.env.SUPPORT_EMAIL || emailReplyTo || emailFrom || 'info@example.com';
     const supportPhone = process.env.SUPPORT_PHONE || '+7 (999) 123-45-67';
-    const companyName = process.env.COMPANY_NAME || 'Bitaro LLC';
+    const companyName = process.env.COMPANY_NAME || 'INFRAYLIKS IT CONSULTING';
 
     if (provider !== 'resend') {
         return res.status(500).json({

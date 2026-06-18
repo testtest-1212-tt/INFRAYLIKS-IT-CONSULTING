@@ -309,5 +309,5 @@ window.addEventListener('resize', function () {
     }
 });
 
-console.log('Bitaro LLC platform loaded');
+console.log('INFRAYLIKS IT CONSULTING platform loaded');
 console.log('Orders now redirect to payment first and send email only after payment success.');

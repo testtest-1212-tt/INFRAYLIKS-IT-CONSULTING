@@ -1,8 +1,8 @@
-# Bitaro LLC - Professional IT Services Platform
+# INFRAYLIKS IT CONSULTING - Professional IT Services Platform
 
 ## 📋 Project Description
 
-**Bitaro LLC** is a modern, professional web platform for IT services with **direct purchase flow**. Built with pure HTML, CSS, and JavaScript (no frameworks), this responsive website provides a complete solution to present services with **automatic email notifications** and **payment gateway integration**.
+**INFRAYLIKS IT CONSULTING** is a modern, professional web platform for IT services with **direct purchase flow**. Built with pure HTML, CSS, and JavaScript (no frameworks), this responsive website provides a complete solution to present services with **automatic email notifications** and **payment gateway integration**.
 
 ### Key Features:
 
@@ -242,7 +242,7 @@ const PAYMENT_REDIRECT_URL = 'https://yandex.kassa.com/pay/YOUR_SHOP_ID';
 
 ```
 ┌────────────────────────────────────────────────────────────────────┐
-│                  Bitaro LLC Web Platform (v2.0)                   │
+│                  INFRAYLIKS IT CONSULTING Web Platform (v2.0)     │
 │                    Simplified Direct Sales Flow                    │
 └────────────────────────────────────────────────────────────────────┘
 
@@ -453,7 +453,7 @@ Edit `css/styles.css`:
 Edit service cards in `index.html` - change names, prices, descriptions
 
 ### Change Company Info:
-Replace "Bitaro LLC" with your company name throughout files
+Replace "INFRAYLIKS IT CONSULTING" with your company name throughout files
 
 ### Adjust Animations:
 Look for `@keyframes` in `css/styles.css`
@@ -495,6 +495,6 @@ For issues:
 
 ---
 
-**Bitaro LLC - Professional IT Services Platform**
+**INFRAYLIKS IT CONSULTING - Professional IT Services Platform**
 
 *Simple. Fast. Professional. Ready to sell.*
